@@ -28,3 +28,4 @@ console.log(undefinedVar);
 // null
 const nullVar = null; // gán giá trị null
 console.log(nullVar);
+console.log(nullVar + num2); // null được coi là 0 khi thực hiện phép toán với số
