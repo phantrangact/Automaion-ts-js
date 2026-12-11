@@ -17,15 +17,19 @@ console.log('Giá trị của d: ' + d);
 // toán tử so sánh, sẽ trả về giá trị boolean (true hoặc false)
 console.log('a > b: ' + (a > b));
 console.log('a < b: ' + (a < b));
-console.log('a >= b: ' + (a >= b));
-console.log('a <= b: ' + (a <= b));
+console.log('a >= b: ' + (a >= b)); // a lớn hơn hoặc bằng b
+console.log('a <= b: ' + (a <= b)); // a nhỏ hơn hoặc bằng b
+// console.log('a <== b: ' + (a <== b)); 
+
 console.log('a == b: ' + (a == b)); // so sánh giá trị, không so sánh kiểu dữ liệu
 console.log('a === b: ' + (a === b)); // so sánh giá trị và kiểu dữ liệu, nên dùng cái này
 console.log('a != b: ' + (a != b)); // so sánh giá trị, không so sánh kiểu dữ liệu
 console.log('a !== b: ' + (a !== b)); // so sánh giá trị và kiểu dữ liệu
 console.log('a == 5: ' + (a == 5));
 console.log('a === 5: ' + (a === 6));
+// !==, ===, "3"+5=35 : các phần này chỉ xuất hiện ở js, ngôn ngữ khác không có, nên cần lưu ý khi học các ngôn ngữ khác.
 
+// in ra console với màu sắc và kích thước khác nhau
 console.log("%ccảnh báo", "color: red; font-size: 20px; font-weight: bold;");
 
 // ${} là cú pháp của template string, giúp chèn giá trị của biến vào trong chuỗi
