@@ -62,17 +62,18 @@ console.log("Mảng cũ sau khi thay đổi giá trị của phần tử:", arr2
 //  còn dùng forEach khi muốn duyệt mảng (read) và thực hiện 1 hành động nào đó với từng phần tử của mảng.
 // for có thể break hoặc return ra khỏi vòng lặp, còn forEach thì không thể break hoặc return ra khỏi vòng lặp.
 
-
-// Biến đổi mảng với map: tạo ra 1 mảng mới từ mảng cũ
+//--- Các method trong array 
+// 1. Biến đổi mảng với map: tạo ra 1 mảng mới từ mảng cũ
+// dùng map khi muốn tạo ra 1 mảng mới từ mảng cũ (modify), cần phải gán biến cho mảng mới,
+// ứng dụng: Chuyển mảng Locator[] thành mảng text string[]
 const arr3 = arr2.map(function (value) {
     return value * 2;
 });
-
 console.log("Mảng mới sau khi biến đổi:", arr3);
-// dùng map khi muốn tạo ra 1 mảng mới từ mảng cũ (modify), cần phải gán biến cho mảng mới,
 
 
-// --- filter: lọc ra các phần tử thỏa mãn điều kiện
+// 2. filter: lọc ra các phần tử thỏa mãn điều kiện
+// ứng dụng: Thu hẹp dữ liệu test (VD: chỉ lấy user có trạng thái ACTIVE hoặc sản phẩm đang giảm giá).
 console.log("Mảng cũ trước khi lọc:", arr2);
 const arr4 = arr2.filter(function (value) {
     if (value > 10 && value < 20) {
@@ -82,3 +83,13 @@ const arr4 = arr2.filter(function (value) {
 });
 console.log("Mảng mới sau khi lọc:", arr4);
 
+// 3. slice(start, end): Cắt một đoạn con của mảng mà không đụng vào mảng gốc
+// Ứng dụng: Lấy 5 phần tử đầu tiên để kiểm tra phân trang (Pagination) trang 1.
+
+const arr5 = arr2.slice(0, 5);
+console.log("chuoi sau khi cat", arr5);
+
+//4. find(callback): Trả về phần tử đầu tiên khớp điều kiện (không thấy trả về undefined).
+// Ứng dụn: Tìm đúng bản ghi đơn hàng theo mã orderId trong response API để kiểm tra chi tiết.
+const arr6 = arr2.find(i => i === 6);
+console.log(arr6);
