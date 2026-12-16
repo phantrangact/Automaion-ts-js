@@ -59,7 +59,7 @@ arr2.forEach((value, index) => {
 });
 console.log("Mảng cũ sau khi thay đổi giá trị của phần tử:", arr2); // mảng cũ bị thay đổi
 // còn forEach thì không tạo ra mảng mới
-//  còn dùng forEach khi muốn duyệt mảng (read) và thực hiện 1 hành động nào đó với từng phần tử của mảng.
+// dùng forEach khi muốn duyệt mảng (read) và thực hiện 1 hành động nào đó với từng phần tử của mảng.
 // for có thể break hoặc return ra khỏi vòng lặp, còn forEach thì không thể break hoặc return ra khỏi vòng lặp.
 
 //--- Các method trong array 

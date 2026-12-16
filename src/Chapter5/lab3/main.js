@@ -8,9 +8,12 @@ function main() {
     printAll(pd);
     deleteLast(pd);
     printAll(pd);
-    getInStockProducts(pd);
-    getPrices(pd);
+    const inStock = getInStockProducts(pd);
+    console.log("Sản phẩm còn hàng ", inStock);
+    const prices = getPrices(pd);
+    console.log("Giá của sản phẩm: ", prices);
     printProperties(pd, 0);
+    getName(pd);
 
 }
 main();

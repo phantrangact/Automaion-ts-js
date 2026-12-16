@@ -37,25 +37,31 @@ function deleteLast(pd) {
 
 // Hàm lấy sp còn hàng, dùng filter
 function getInStockProducts(pd) {
-    const f = pd.filter(function (value) {
+    return pd.filter(function (value) {
         return value.inStock === true;
     });
-    console.log("Sản phẩm còn hàng ", f);
+    // console.log("Sản phẩm còn hàng ", f);
 }
 
 // Hàm lấy giá của sản phẩm, dùng map()
 function getPrices(pd) {
-    const p = pd.map(function (value) {
+    return pd.map(function (value) {
         return value.price;
-    })
-    console.log("Giá của Sp ", p);
+    });
+    //console.log("Giá của Sp ", p);
 }
 
 // hàm lấy danh sách các thuộc tính của phần tử đầu tiên dùng for in
 function printProperties(pd, stt) {
     const pd0 = pd[stt];
-    console.log(pd0);
     for (const key in pd0) {
-        console.log(`Các thuộc tính của sản phẩm ${stt}`, pd0[key]);
+        console.log(key, ":", pd0[key]);
     };
+}
+
+// hàm Dùng forEach( ) để in ra tất cả tên sản phẩm.
+function getName(pd) {
+    pd.forEach(function (value, index) {
+        console.log(value.name);
+    });
 }
